@@ -1478,11 +1478,11 @@ struct Tendermint_Abci_ResponseFinalizeBlock {
   // `Message` and `Message+*Additions` files in the SwiftProtobuf library for
   // methods supported on all messages.
 
-  /// set of block events emmitted as part of executing the block
+  /// set of block events emitted as part of executing the block
   var events: [Tendermint_Abci_Event] = []
 
   /// the result of executing each transaction including the events
-  /// the particular transction emitted. This should match the order
+  /// the particular transaction emitted. This should match the order
   /// of the transactions delivered in the block itself
   var txResults: [Tendermint_Abci_ExecTxResult] = []
 
